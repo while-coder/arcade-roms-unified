@@ -1575,6 +1575,240 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/arcade-roms/main/screenshots/07df11ca2bb9fcffb010dacc.png"
     },
     {
+      "name": "三国志 II · 火凤凰",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofhfh.zip",
+      "file_size": 2760754,
+      "sha256": "602e4fc3bdbbd3c6789a3a5b5cf3e5d51b4b94f4c0336a85458d18b1da7b82a0",
+      "rom_name": "wofhfh",
+      "file_name": "wofhfh.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://cloud.winkawaks.org/wofhfh/ddfde9e6f2d78a7da0528339537555ba/wofhfh.zip",
+      "name_en": "Warriors of Fate: Huo Fenghuang"
+    },
+    {
+      "name": "三国志 II · 三剑圣（第 1 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wof3js.zip",
+      "file_size": 2850622,
+      "sha256": "57c946e8d2c56f27b7d0457edf0ddf15a4cdfedb9fafae909264b706b46a6d40",
+      "rom_name": "wof3js",
+      "file_name": "wof3js.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wof3js",
+      "name_en": "Warriors of Fate: San Jian Sheng (set 1)"
+    },
+    {
+      "name": "三国志 II · 三剑圣（第 2 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wof3jsa.zip",
+      "file_size": 2749138,
+      "sha256": "cc2c4853f64dfa5b8ff6217d5326783cf77d2dd402a6d9e698e7d16234cb2953",
+      "rom_name": "wof3jsa",
+      "file_name": "wof3jsa.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wof3jsa",
+      "name_en": "Warriors of Fate: San Jian Sheng (set 2)"
+    },
+    {
+      "name": "三国志 II · 三圣剑（第 1 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wof3sj.zip",
+      "file_size": 2749906,
+      "sha256": "8060ef3288ea7ec519521c9edb9cc4de95a741cede94037d5bb193d8fa35ca39",
+      "rom_name": "wof3sj",
+      "file_name": "wof3sj.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wof3sj",
+      "name_en": "Warriors of Fate: San Sheng Jian (set 1)"
+    },
+    {
+      "name": "三国志 II · 三圣剑（第 2 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wof3sja.zip",
+      "file_size": 2754905,
+      "sha256": "89cc4b23ba2ef526f8a4f8ed3d1aff02475ed99b4c0ce7cb0eaa1561af890f68",
+      "rom_name": "wof3sja",
+      "file_name": "wof3sja.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wof3sja",
+      "name_en": "Warriors of Fate: San Sheng Jian (set 2)"
+    },
+    {
+      "name": "三国志 II · 三国英雄传（第 1 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofh.zip",
+      "file_size": 2718911,
+      "sha256": "984d2fe826f8b444e9fc5708e468ecbb6c8ef93fd4453de067b8801f0327480b",
+      "rom_name": "wofh",
+      "file_name": "wofh.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wofh",
+      "name_en": "Warriors of Fate: Sanguo Yingxiong Zhuan (set 1)"
+    },
+    {
+      "name": "三国志 II · 三国英雄传（第 2 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofha.zip",
+      "file_size": 2717869,
+      "sha256": "45d7469085a9c6e7207f2846a2c2e661c30f4aeb1d53952e52b99dde392b090b",
+      "rom_name": "wofha",
+      "file_name": "wofha.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wofha",
+      "name_en": "Warriors of Fate: Sanguo Yingxiong Zhuan (set 2)"
+    },
+    {
+      "name": "三国志 II · 圣剑三国（第 1 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofsj.zip",
+      "file_size": 2750483,
+      "sha256": "0773cd2f344302179f2d02d3c68e0271dce8a6b34c1bf061ca7ff5bfeaa3ee05",
+      "rom_name": "wofsj",
+      "file_name": "wofsj.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wofsj",
+      "name_en": "Warriors of Fate: Sheng Jian Sanguo (set 1)"
+    },
+    {
+      "name": "三国志 II · 圣剑三国（第 2 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofsja.zip",
+      "file_size": 2755420,
+      "sha256": "a1e87cde27cc23452180427aedb3e6952169caa2942145c64f4d39aa06c4de2d",
+      "rom_name": "wofsja",
+      "file_name": "wofsja.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wofsja",
+      "name_en": "Warriors of Fate: Sheng Jian Sanguo (set 2)"
+    },
+    {
+      "name": "吞食天地 II：赤壁之战（日版修改版）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofjh.zip",
+      "file_size": 3947586,
+      "sha256": "43d8229b087d266450426ef83f79fb82aa57018e7f3908088b0738cdd5c19ae6",
+      "rom_name": "wofjh",
+      "file_name": "wofjh.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wofjh",
+      "name_en": "Warriors of Fate: Tenchi wo Kurau II: Sekiheki no Tatakai (Japan hack)"
+    },
+    {
+      "name": "三国志 II · 亚洲版修改版（第 1 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofah.zip",
+      "file_size": 3929076,
+      "sha256": "85100823f2f99d23171a34f1344f284907cd1d1ac3ce8419128e3366566111b6",
+      "rom_name": "wofah",
+      "file_name": "wofah.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wofah",
+      "name_en": "Warriors of Fate: Asia hack (set 1)"
+    },
+    {
+      "name": "三国志 II · 亚洲版修改版（第 2 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofaha.zip",
+      "file_size": 3929104,
+      "sha256": "e416e3450942a6d1c0e60f862d86318d26ef39cc71f33544a555b65259ef8f17",
+      "rom_name": "wofaha",
+      "file_name": "wofaha.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wofaha",
+      "name_en": "Warriors of Fate: Asia hack (set 2)"
+    },
+    {
+      "name": "三国志 II · 亚洲版修改版（第 3 套）",
+      "genre": "动作过关",
+      "tags": [
+        "CPS1",
+        "改版"
+      ],
+      "download_url": "wofahb.zip",
+      "file_size": 3929103,
+      "sha256": "18053a7e3a973b646c3dd0bbc215763245c13c013b6e28a0e5d00bbec5a7aaa1",
+      "rom_name": "wofahb",
+      "file_name": "wofahb.zip",
+      "system": "CPS1",
+      "year": "1992",
+      "dependencies": [],
+      "source_url": "https://www.planetemu.net/en/rom/finalburn-neo-arcade-games/wofahb",
+      "name_en": "Warriors of Fate: Asia hack (set 3)"
+    },
+    {
       "name": "X 战警 - 磁场原子人 (950105 Euro)",
       "genre": "格斗",
       "publisher": "Capcom",
