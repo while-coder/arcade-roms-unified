@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-14",
   "rom_url_base": "./roms/",
   "games": [
     {
@@ -18707,6 +18707,780 @@
         "puzzli2.zip"
       ],
       "screenshot_url": "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/701bce96b276cabee65970b57d8aa00926f692bc/Named_Snaps/Puzzli%202%20Super%20%28V200%29.png"
+    },
+    {
+      "rom_name": "knightsh",
+      "file_name": "knightsh.zip",
+      "name": "圆桌骑士（修改版 1）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/knightsh.zip",
+      "file_size": 2354809,
+      "sha256": "76ebcd0f485dbcb52bf85c8f19c7ff52006acc6f4f8f5ccd52f703c31330b45d",
+      "download_url": "knightsh.zip",
+      "dependencies": [],
+      "name_en": "Knights of the Round (hack)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1991"
+    },
+    {
+      "rom_name": "knightsh2",
+      "file_name": "knightsh2.zip",
+      "name": "圆桌骑士（修改版 2）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/knightsh2.zip",
+      "file_size": 2354783,
+      "sha256": "4626f9deb0428a81edbc6c743068bb98c28b0ee4fde0c6e79e562ccb8c594e42",
+      "download_url": "knightsh2.zip",
+      "dependencies": [],
+      "name_en": "Knights of the Round (bootleg, World 911127 alt)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1991"
+    },
+    {
+      "rom_name": "ffightjh",
+      "file_name": "ffightjh.zip",
+      "name": "快打旋风 Street Smart（日版修改）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/ffightjh.zip",
+      "file_size": 1188941,
+      "sha256": "ebd496ed5d7837a00649b1e9bf18c1c06f81f5bc41ec3d5016e0d0978197f8e3",
+      "download_url": "ffightjh.zip",
+      "dependencies": [
+        "ffight.zip"
+      ],
+      "name_en": "Street Smart / Final Fight (Japan, hack)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1989"
+    },
+    {
+      "rom_name": "dinot",
+      "file_name": "dinot.zip",
+      "name": "恐龙快打 Turbo",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/dinot.zip",
+      "file_size": 4114592,
+      "sha256": "cb2e2407341ca3d493aecbfb0de0a934e5aaf94762302346fed2e1dd68b1a13e",
+      "download_url": "dinot.zip",
+      "dependencies": [],
+      "name_en": "Cadillacs and Dinosaurs Turbo 97 (bootleg, Asia TW 930223, set 1)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1993"
+    },
+    {
+      "rom_name": "dinoeh",
+      "file_name": "dinoeh.zip",
+      "name": "恐龙快打（930201 修改版）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/dinoeh.zip",
+      "file_size": 4114683,
+      "sha256": "b3db220bc690e552e42a999e3a901de45cd8fa3088310bbebf2c67a98bdb50cd",
+      "download_url": "dinoeh.zip",
+      "dependencies": [],
+      "name_en": "Cadillacs and Dinosaurs (hack, World 930201)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1993"
+    },
+    {
+      "rom_name": "dinohc",
+      "file_name": "dinohc.zip",
+      "name": "恐龙快打（中文版）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/dinohc.zip",
+      "file_size": 2889265,
+      "sha256": "187259455bc9fde27491e68bee23815437b95e53eb1b4c42cf7dea28b2f40de3",
+      "download_url": "dinohc.zip",
+      "dependencies": [],
+      "name_en": "Cadillacs and Dinosaurs (Chinese bootleg, Asia TW 930223)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1993"
+    },
+    {
+      "rom_name": "dinohunt",
+      "file_name": "dinohunt.zip",
+      "name": "恐龙猎人（中文版）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/dinohunt.zip",
+      "file_size": 2865749,
+      "sha256": "0eb9fd5b235cecc21e29abd94c18f479f7baee4cb1596383b167b41faf7e96c1",
+      "download_url": "dinohunt.zip",
+      "dependencies": [],
+      "name_en": "Dinosaur Hunter (Chinese bootleg of Cadillacs and Dinosaurs)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1993"
+    },
+    {
+      "rom_name": "punisherbz",
+      "file_name": "punisherbz.zip",
+      "name": "惩罚者：飙风战警（中文版）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/punisherbz.zip",
+      "file_size": 2797190,
+      "sha256": "ad3b36681601a98e817d645a13291d524f0884b999dc434851a46475121ff8e0",
+      "download_url": "punisherbz.zip",
+      "dependencies": [],
+      "name_en": "Biaofeng Zhanjing (Chinese bootleg of The Punisher)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "2002"
+    },
+    {
+      "rom_name": "sf2dkot2",
+      "file_name": "sf2dkot2.zip",
+      "name": "街头霸王 II：Double K.O. Turbo 2",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2dkot2.zip",
+      "file_size": 3645546,
+      "sha256": "ff7d520b66ed26f97081759f9f480c2a751c82bf2cf9f1e2f24b603b25b37f65",
+      "download_url": "sf2dkot2.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Champion Edition (Double K.O. Turbo II, bootleg)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2mdt",
+      "file_name": "sf2mdt.zip",
+      "name": "街头霸王 II：Magic Delta Turbo",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2mdt.zip",
+      "file_size": 3553992,
+      "sha256": "965bcbe30c25d2eb08b9a47ab318af6cf272c1e448f60625d37c38ed10c6a975",
+      "download_url": "sf2mdt.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Magic Delta Turbo (bootleg, set 1)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2dongb",
+      "file_name": "sf2dongb.zip",
+      "name": "街头霸王 II：东方不败",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2dongb.zip",
+      "file_size": 404950,
+      "sha256": "bd2d177e0f15e3af693afe864305875f64a918a274b00bba7ceca407810e7d9f",
+      "download_url": "sf2dongb.zip",
+      "dependencies": [
+        "sf2ce.zip"
+      ],
+      "name_en": "Street Fighter II': Champion Edition (Dongfang Bubai protection, bootleg)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2accp2",
+      "file_name": "sf2accp2.zip",
+      "name": "街头霸王 II：加速版 2",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2accp2.zip",
+      "file_size": 3623707,
+      "sha256": "c8b686595e50f86742ee86b6cf85b29ac45f909658fed347df5d08c746d9113a",
+      "download_url": "sf2accp2.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Champion Edition (Accelerator Pt.II, bootleg)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2tlona",
+      "file_name": "sf2tlona.zip",
+      "name": "街头霸王 II：屠龙版",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2tlona.zip",
+      "file_size": 3877620,
+      "sha256": "f7f5c7466f0fd88891961e9312c14c8e66b77a4d4ac0700fc66ff8df11f45b3f",
+      "download_url": "sf2tlona.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Champion Edition (Tu Long, Chinese bootleg, set 1)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2rb",
+      "file_name": "sf2rb.zip",
+      "name": "街头霸王 II：彩虹版 1",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2rb.zip",
+      "file_size": 3593959,
+      "sha256": "6cf55b3943599d1d6f8713df4b590ff20d01a7f13db3ea80a46f793a8855b612",
+      "download_url": "sf2rb.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Champion Edition (Rainbow, bootleg, set 1)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2rb2",
+      "file_name": "sf2rb2.zip",
+      "name": "街头霸王 II：彩虹版 2",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2rb2.zip",
+      "file_size": 3576067,
+      "sha256": "fae852da12af0fbe7f5210b337c97ce6ac71cfe60d7cc94f61980ff6d3437930",
+      "download_url": "sf2rb2.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Champion Edition (Rainbow, bootleg, set 2)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2red",
+      "file_name": "sf2red.zip",
+      "name": "街头霸王 II：红波版（第 1 套）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2red.zip",
+      "file_size": 3671528,
+      "sha256": "1555257cdf37aba5f6a5bb410132d9bc0f46737e4eeb847e8dee089f0e7f68a6",
+      "download_url": "sf2red.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Champion Edition (Red Wave, bootleg, set 1)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2red2",
+      "file_name": "sf2red2.zip",
+      "name": "街头霸王 II：红波版（第 3 套）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2red2.zip",
+      "file_size": 3868461,
+      "sha256": "17587f480242ea5e46cc422844d12649daa7364e3496a389a798c5bb3480af12",
+      "download_url": "sf2red2.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Champion Edition (Red Wave, bootleg, set 3)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2koryu",
+      "file_name": "sf2koryu.zip",
+      "name": "街头霸王 II：降龙版",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2koryu.zip",
+      "file_size": 3639321,
+      "sha256": "79b424082374f017f754c20106953326097022c1ab6635db6a2c63743179d7d0",
+      "download_url": "sf2koryu.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II': Champion Edition (Xiang Long, Chinese bootleg, set 1)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1992"
+    },
+    {
+      "rom_name": "sf2thndr",
+      "file_name": "sf2thndr.zip",
+      "name": "街头霸王 II：雷电版",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sf2thndr.zip",
+      "file_size": 3511555,
+      "sha256": "0364b1dd63398950abd044173ba19fcbcfcded3aa9ff6e18d3acd5c20b9f01e8",
+      "download_url": "sf2thndr.zip",
+      "dependencies": [],
+      "name_en": "Street Fighter II: The World Warrior (Thunder Edition, bootleg, set 1)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "1991"
+    },
+    {
+      "rom_name": "kodh",
+      "file_name": "kodh.zip",
+      "name": "龙王战士（修改版）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/kodh.zip",
+      "file_size": 2370390,
+      "sha256": "8ccc851666f927f371a5ec8216bf19dc80cf3b0c8a901ce58f1463082e6a5e66",
+      "download_url": "kodh.zip",
+      "dependencies": [],
+      "name_en": "The King of Dragons (hack)",
+      "system": "CPS1",
+      "tags": [
+        "CPS1",
+        "修改版"
+      ],
+      "year": "2002"
+    },
+    {
+      "rom_name": "svcplus",
+      "name": "SNK vs. Capcom：SVC Chaos Plus",
+      "file_name": "svcplus.zip",
+      "file_size": 43048225,
+      "sha256": "1a923c6e9aa23116edf1c4431c7f2f1d54e5c074a5267ca89ff78804e12877b2",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/svcplus.zip",
+      "download_url": "svcplus.zip",
+      "dependencies": [
+        "neogeo.zip"
+      ],
+      "name_en": "SNK vs. Capcom - SVC Chaos Plus (bootleg set 1)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2003"
+    },
+    {
+      "rom_name": "svcsplus",
+      "name": "SNK vs. Capcom：SVC Chaos Super Plus",
+      "file_name": "svcsplus.zip",
+      "file_size": 43343692,
+      "sha256": "f06f4c64985db896c67e9920ceee301a3eb15786ce15e2f730ee25f0ed9213d3",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/svcsplus.zip",
+      "download_url": "svcsplus.zip",
+      "dependencies": [
+        "neogeo.zip"
+      ],
+      "name_en": "SNK vs. Capcom - SVC Chaos Super Plus (bootleg)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2003"
+    },
+    {
+      "rom_name": "mslug3b6",
+      "file_name": "mslug3b6.zip",
+      "name": "合金弹头 3：非官方合金弹头 6",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/mslug3b6.zip",
+      "file_size": 2216294,
+      "sha256": "50877ca4dfc74febcce633cb9e97bf9e654a3da34959366550df4d24aa5465ea",
+      "download_url": "mslug3b6.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "mslug3.zip"
+      ],
+      "name_en": "Metal Slug 6 (bootleg of Metal Slug 3)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2000"
+    },
+    {
+      "rom_name": "ms4plus",
+      "file_name": "ms4plus.zip",
+      "name": "合金弹头 4 Plus",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/ms4plus.zip",
+      "file_size": 421261,
+      "sha256": "cb00db00bfe18f4920fdf67d94969eb5cd1e0d1404e4bba63c2e812c8af7072d",
+      "download_url": "ms4plus.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "mslug4.zip"
+      ],
+      "name_en": "Metal Slug 4 Plus (bootleg)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2002"
+    },
+    {
+      "rom_name": "ms5plus",
+      "file_name": "ms5plus.zip",
+      "name": "合金弹头 5 Plus",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/ms5plus.zip",
+      "file_size": 1513879,
+      "sha256": "1b93945215361f97d7567e49ae81478d7a07cc9e4df9f638857a6c9ee2f4747b",
+      "download_url": "ms5plus.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "mslug5.zip"
+      ],
+      "name_en": "Metal Slug 5 Plus (bootleg)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2003"
+    },
+    {
+      "rom_name": "cthd2003",
+      "name": "拳皇 2001：卧虎藏龙 2003",
+      "file_name": "cthd2003.zip",
+      "file_size": 26583379,
+      "sha256": "da6e768710c12443c83852a24a24929a28a9c32c3a41357fba28d9e4d4e73f1e",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/cthd2003.zip",
+      "download_url": "cthd2003.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof2001.zip"
+      ],
+      "name_en": "Crouching Tiger Hidden Dragon 2003 (hack of The King of Fighters 2001)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2003"
+    },
+    {
+      "rom_name": "ct2k3sp",
+      "name": "拳皇 2001：卧虎藏龙 2003 Super Plus",
+      "file_name": "ct2k3sp.zip",
+      "file_size": 26691356,
+      "sha256": "8677b01a20dd00f1225d729332a978a9c717dce18618cb44839872d346680760",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/ct2k3sp.zip",
+      "download_url": "ct2k3sp.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof2001.zip"
+      ],
+      "name_en": "Crouching Tiger Hidden Dragon 2003 Super Plus (hack of The King of Fighters 2001)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2003"
+    },
+    {
+      "rom_name": "kf2k2mp",
+      "file_name": "kf2k2mp.zip",
+      "name": "拳皇 2002：Magic Plus",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/kf2k2mp.zip",
+      "file_size": 3097086,
+      "sha256": "d1ffb3eb95b3ff5a72244904bed46ba24c6ff73b732b2bdd71760b4f0d9a417e",
+      "download_url": "kf2k2mp.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof2002.zip"
+      ],
+      "name_en": "The King of Fighters 2002 Magic Plus (bootleg, set 1)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2002"
+    },
+    {
+      "rom_name": "kf2k2mp2",
+      "file_name": "kf2k2mp2.zip",
+      "name": "拳皇 2002：Magic Plus II",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/kf2k2mp2.zip",
+      "file_size": 2432456,
+      "sha256": "d6d5588b151a2b1f55ad16dcbc2bd1290d9e93ad4ee43fa49f3add092ec16781",
+      "download_url": "kf2k2mp2.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof2002.zip"
+      ],
+      "name_en": "The King of Fighters 2002 Magic Plus II (bootleg)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2002"
+    },
+    {
+      "rom_name": "kf2k3pl",
+      "file_name": "kf2k3pl.zip",
+      "name": "拳皇 2004 Plus / Hero",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/kf2k3pl.zip",
+      "file_size": 4204125,
+      "sha256": "f189138f4d14e10de3c1350f1235bb1c9ffad0e0ca7c02ea2dd3d14e73e73687",
+      "download_url": "kf2k3pl.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof2003.zip"
+      ],
+      "name_en": "The King of Fighters 2004 Plus / Hero (bootleg of The King of Fighters 2003)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2003"
+    },
+    {
+      "rom_name": "kof96cn",
+      "file_name": "kof96cn.zip",
+      "name": "拳皇 96：中文修改版",
+      "source_url": "https://archive.org/download/fbneo-rom-collection/arcade/kof96cn.zip",
+      "file_size": 6364389,
+      "sha256": "e8d8396ab70aa98c4dabea51ddf62cbfa667d18edaafd59f6cc8c425e374c0d4",
+      "download_url": "kof96cn.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof96.zip"
+      ],
+      "name_en": "The King of Fighters '96 (Chinese Edition, ver 1.0, Hack)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "200?"
+    },
+    {
+      "rom_name": "kof96ae",
+      "name": "拳皇 96：周年纪念版",
+      "file_name": "kof96ae.zip",
+      "file_size": 28056589,
+      "sha256": "ecccd8134808898a9dbf0d9fd029f4ddacc84a8dd94bd8c8fdb3c018d8349a82",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/kof96ae.zip",
+      "download_url": "kof96ae.zip",
+      "dependencies": [
+        "neogeo.zip"
+      ],
+      "name_en": "The King of Fighters '96 (Anniversary, Hack)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2007"
+    },
+    {
+      "rom_name": "kof97pls",
+      "file_name": "kof97pls.zip",
+      "name": "拳皇 97 Plus",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/kof97pls.zip",
+      "file_size": 1430577,
+      "sha256": "87a9570f53efeb958abb852f59515c6db3198e8afe25f2905e5b6e3f5584487a",
+      "download_url": "kof97pls.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof97.zip"
+      ],
+      "name_en": "The King of Fighters '97 Plus (bootleg)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "1997"
+    },
+    {
+      "rom_name": "kof97cn",
+      "name": "拳皇 97：十周年中文版",
+      "file_name": "kof97cn.zip",
+      "file_size": 8349226,
+      "sha256": "87c8ca0db75b83529a308ff068012240ace6222b098ffaa4063c03b579da6797",
+      "source_url": "https://archive.org/download/fbneo-rom-collection/arcade/kof97cn.zip",
+      "download_url": "kof97cn.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof97.zip"
+      ],
+      "name_en": "The King of Fighters '97 (10th Anniversary Chinese Edition, Hack)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2007"
+    },
+    {
+      "rom_name": "kof97oro",
+      "name": "拳皇 97：大蛇加强版 2003",
+      "file_name": "kof97oro.zip",
+      "file_size": 18229133,
+      "sha256": "3c7bc3417a54c83fbba9ef0cfec7211015defd43f468155ed215652645b46a51",
+      "source_url": "https://archive.org/download/fbneo-rom-collection/arcade/kof97oro.zip",
+      "download_url": "kof97oro.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof97.zip"
+      ],
+      "name_en": "The King of Fighters '97 Chongchu Jianghu Plus 2003 (bootleg, set 1)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "1997"
+    },
+    {
+      "rom_name": "kof97xt",
+      "name": "拳皇 97：最终决战",
+      "file_name": "kof97xt.zip",
+      "file_size": 11812647,
+      "sha256": "5f727c81c0474fcdf75041a9d43a42593ecedf9df59e6990a55c80213bad8b80",
+      "source_url": "https://archive.org/download/fbneo-rom-collection/arcade/kof97xt.zip",
+      "download_url": "kof97xt.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof97.zip"
+      ],
+      "name_en": "The King of Fighters '97 (Final Battle, Hack)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2007"
+    },
+    {
+      "rom_name": "kogplus",
+      "name": "拳皇 97：格斗之王 Plus",
+      "file_name": "kogplus.zip",
+      "file_size": 19107575,
+      "sha256": "2e36f34de43fe6f01e3285ea822373967cae4bc37aa701313de8e9087f284e54",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/kogplus.zip",
+      "download_url": "kogplus.zip",
+      "dependencies": [
+        "neogeo.zip",
+        "kof97.zip"
+      ],
+      "name_en": "King of Gladiator Plus (The King of Fighters '97 bootleg)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "1997"
+    },
+    {
+      "rom_name": "kof98ae",
+      "name": "拳皇 98：周年纪念版",
+      "file_name": "kof98ae.zip",
+      "file_size": 50612399,
+      "sha256": "29efc11bfc31d293608961612d0d4e96d133b1dbb1614d3d06a84fc90518cd93",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/kof98ae.zip",
+      "download_url": "kof98ae.zip",
+      "dependencies": [
+        "neogeo.zip"
+      ],
+      "name_en": "The King of Fighters '98 - The Slugfest / King of Fighters '98 - Dream Match Never Ends (Anniversary, Hack)",
+      "system": "NEOGEO",
+      "tags": [
+        "NEOGEO",
+        "修改版"
+      ],
+      "year": "2007"
+    },
+    {
+      "rom_name": "pacmanf",
+      "file_name": "pacmanf.zip",
+      "name": "吃豆人（加速修改版）",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/pacmanf.zip",
+      "file_size": 14148,
+      "sha256": "fca908f0a1191ef28007574c7e6468c471c81ce5d8b32443b9ea8bd091fecd55",
+      "download_url": "pacmanf.zip",
+      "dependencies": [],
+      "name_en": "Pac-Man (Midway, speedup hack)",
+      "system": "Pac-man",
+      "tags": [
+        "Pac-man",
+        "修改版"
+      ],
+      "year": "1980"
+    },
+    {
+      "rom_name": "pacheart",
+      "file_name": "pacheart.zip",
+      "name": "吃豆人（爱心版）",
+      "source_url": "https://archive.org/download/fbneo-rom-collection/arcade/pacheart.zip",
+      "file_size": 11436,
+      "sha256": "5cbc58a4105d511df6b841f1e6a24cd57b70f53e32b8eea65c1551c7b943fe93",
+      "download_url": "pacheart.zip",
+      "dependencies": [
+        "puckman.zip"
+      ],
+      "name_en": "Pac-Man (Hearts)",
+      "system": "Pac-man",
+      "tags": [
+        "Pac-man",
+        "修改版"
+      ],
+      "year": "1981"
+    },
+    {
+      "rom_name": "dland",
+      "file_name": "dland.zip",
+      "name": "泡泡龙：梦幻乐园",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/dland.zip",
+      "file_size": 185389,
+      "sha256": "014c15ad3bbd726f3a29174ad3b6373484888a9529be6e18ede65d72f4204d3c",
+      "download_url": "dland.zip",
+      "dependencies": [
+        "bublbobl.zip"
+      ],
+      "name_en": "Dream Land / Super Dream Land (bootleg of Bubble Bobble)",
+      "system": "Taito Misc",
+      "tags": [
+        "Taito Misc",
+        "修改版"
+      ],
+      "year": "1987"
+    },
+    {
+      "rom_name": "sboblboa",
+      "file_name": "sboblboa.zip",
+      "name": "超级泡泡龙",
+      "source_url": "https://archive.org/download/fba-arcade-v0.2.97.29/sboblboa.zip",
+      "file_size": 187218,
+      "sha256": "a19d888aa3e25a008d29d4ddc7c8792ced7e4e6e965b16ac92de5bc3d008664a",
+      "download_url": "sboblboa.zip",
+      "dependencies": [
+        "bublbobl.zip"
+      ],
+      "name_en": "Super Bobble Bobble (set 1)",
+      "system": "Taito Misc",
+      "tags": [
+        "Taito Misc",
+        "修改版"
+      ],
+      "year": "1986"
     }
   ],
   "dependency_files": [
